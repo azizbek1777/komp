@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROCESSOR PRO — Premium Protsessorlar Internet-Do'koni</title>
+    <!-- Google Fonts: Orbitron & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Neon Glow Elements -->
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span>
+                <span class="logo-text">PROCESSOR <span class="neon-accent">PRO</span></span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="headerSearchInput" placeholder="Protsessor qidirish...">
+                </div>
+
+                <button class="icon-btn" id="wishlistBtn" title="Sevimlilar">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn" id="cartBtn" title="Savatcha">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+
+                <button class="btn btn-outline login-btn" id="loginOpenBtn">
+                    <i class="fa-regular fa-user"></i>
+                    <span id="loginBtnText">Login</span>
+                </button>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyuni ochish">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-bolt"></i> YAngi avlod arxitekturasi 2026
+                </div>
+                <h1 class="hero-title">POWER YOUR <span class="gradient-text">FUTURE</span></h1>
+                <p class="hero-subtitle">
+                    Eng so'nggi avlod Intel Core, AMD Ryzen, Intel Xeon va AMD Threadripper protsessorlari. 
+                    Maksimal tezlik, sun'iy intellekt quvvati va cheksiz unumdorlikni kashf eting.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        <span>Shop Now</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#categories" class="btn btn-glass">
+                        <span>Kategoriyalar</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>30+</h3>
+                        <p>Flagman Modellar</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>3 Yil</h3>
+                        <p>Rasmiy Kafolat</p>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Tezkor Yetkazib Berish</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="cpu-showcase">
+                    <div class="cpu-ring ring-outer"></div>
+                    <div class="cpu-ring ring-inner"></div>
+                    <div class="cpu-chip-card glass-card">
+                        <div class="chip-pins-top"></div>
+                        <div class="chip-core">
+                            <div class="chip-brand">PROCESSOR PRO</div>
+                            <div class="chip-model">ULTRA 9 / RYZEN 9</div>
+                            <div class="chip-specs-mini">
+                                <span>6.2 GHz</span>
+                                <span>•</span>
+                                <span>3nm</span>
+                            </div>
+                        </div>
+                        <div class="chip-pins-bottom"></div>
+                    </div>
+                    <div class="floating-badge badge-top">
+                        <i class="fa-solid fa-gauge-high"></i> Ultra FPS
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <i class="fa-solid fa-microchip"></i> AI Engine
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KATEGORIYALAR</span>
+                <h2 class="section-title">O'zingizga mos <span class="neon-accent">arxitekturani</span> tanlang</h2>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card glass-card active-cat" data-category="all">
+                    <div class="cat-icon all-icon"><i class="fa-solid fa-border-all"></i></div>
+                    <h3>Barcha Modellar</h3>
+                    <p>30 ta protsessor</p>
+                </div>
+                <div class="category-card glass-card" data-category="Intel Core">
+                    <div class="cat-icon intel-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Intel Core</h3>
+                    <p>i3, i5, i7, i9 seriyalari</p>
+                </div>
+                <div class="category-card glass-card" data-category="AMD Ryzen">
+                    <div class="cat-icon amd-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                    <h3>AMD Ryzen</h3>
+                    <p>Ryzen 3, 5, 7, 9 seriyalari</p>
+                </div>
+                <div class="category-card glass-card" data-category="Intel Xeon">
+                    <div class="cat-icon xeon-icon"><i class="fa-solid fa-server"></i></div>
+                    <h3>Intel Xeon</h3>
+                    <p>Server va Workstation</p>
+                </div>
+                <div class="category-card glass-card" data-category="AMD Threadripper">
+                    <div class="cat-icon tr-icon"><i class="fa-solid fa-atom"></i></div>
+                    <h3>AMD Threadripper</h3>
+                    <p>Ekstremal HEDT quvvati</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS & FILTER SECTION -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">KATALOG</span>
+                <h2 class="section-title">Premium <span class="gradient-text">Protsessorlar</span></h2>
+            </div>
+
+            <!-- FILTER TOOLBAR -->
+            <div class="filter-toolbar glass-card">
+                <div class="filter-group brand-tabs">
+                    <button class="filter-tab active" data-brand="all">Barchasi</button>
+                    <button class="filter-tab" data-brand="Intel">Intel</button>
+                    <button class="filter-tab" data-brand="AMD">AMD</button>
+                    <button class="filter-tab" data-brand="wishlist"><i class="fa-solid fa-heart"></i> Sevimlilar</button>
+                </div>
+
+                <div class="filter-controls">
+                    <div class="control-item">
+                        <label for="categorySelect"><i class="fa-solid fa-layer-group"></i></label>
+                        <select id="categorySelect">
+                            <option value="all">Barcha Kategoriyalar</option>
+                            <option value="Intel Core">Intel Core (i3/i5/i7/i9)</option>
+                            <option value="AMD Ryzen">AMD Ryzen (3/5/7/9)</option>
+                            <option value="Intel Xeon">Intel Xeon</option>
+                            <option value="AMD Threadripper">AMD Threadripper</option>
+                        </select>
+                    </div>
+
+                    <div class="control-item">
+                        <label for="sortSelect"><i class="fa-solid fa-arrow-up-wide-short"></i></label>
+                        <select id="sortSelect">
+                            <option value="default">Saralash: Standart</option>
+                            <option value="price-asc">Narx: Arzonidan qimmatiga</option>
+                            <option value="price-desc">Narx: Qimmatidan arzoniga</option>
+                            <option value="rating-desc">Reyting: Eng yuqori</option>
+                        </select>
+                    </div>
+
+                    <div class="control-item filter-search">
+                        <i class="fa-solid fa-search"></i>
+                        <input type="text" id="catalogSearchInput" placeholder="Model, soket yoki yadro...">
+                    </div>
+                </div>
+            </div>
+
+            <div class="results-info">
+                <p>Ko'rsatilmoqda: <strong id="visibleCount">30</strong> ta mahsulot</p>
+                <button class="reset-filter-btn" id="resetFiltersBtn">
+                    <i class="fa-solid fa-rotate-left"></i> Filterni tozalash
+                </button>
+            </div>
+
+            <!-- PRODUCTS GRID -->
+            <div class="products-grid" id="productsGrid">
+                <!-- JavaScript orqali 30 ta mahsulot dinamik yuklanadi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-wrapper glass-card">
+                <div class="about-content">
+                    <span class="section-tag">BIZ HAQIMIZDA</span>
+                    <h2 class="section-title">Nega aynan <span class="neon-accent">PROCESSOR PRO</span>?</h2>
+                    <p>
+                        PROCESSOR PRO — O'zbekistondagi kompyuter ishqibozlari, geymerlar, 3D dizaynerlar va server muhandislari uchun 
+                        eng yirik ixtisoslashtirilgan protsessorlar markazi. Biz faqat original, zavod muhriga ega bo'lgan 
+                        va rasmiy kafolatlangan chiplarni taqdim etamiz.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-box">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <h4>100% Original Mahsulot</h4>
+                                <p>Har bir protsessor seriya raqami orqali rasmiy saytda tekshiriladi.</p>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fa-solid fa-truck-fast"></i>
+                            <div>
+                                <h4>Butun O'zbekiston Bo'ylab</h4>
+                                <p>Toshkent bo'ylab 2 soatda, viloyatlarga 24 soat ichida yetkazib beramiz.</p>
+                            </div>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fa-solid fa-headset"></i>
+                            <div>
+                                <h4>Bepul Texnik Maslahat</h4>
+                                <p>Ona plata (Motherboard) va sovutish tizimini moslashda yordam beramiz.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">BOG'LANISH</span>
+                <h2 class="section-title">Savollaringiz bormi? <span class="gradient-text">Biz bilan bog'laning</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info glass-card">
+                    <h3>Aloqa Ma'lumotlari</h3>
+                    <p>Mutaxassislarimiz sizga eng optimal protsessorni tanlashda yordam berishadi.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Toshkent sh., Shayxontohur tumani, Malika savdo majmuasi, A-12</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+998 (90) 123-45-67</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>support@processorpro.uz</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Har kuni: 09:00 — 21:00</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://t.me" target="_blank" class="social-btn telegram">
+                            <i class="fa-brands fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                            <i class="fa-brands fa-instagram"></i> Instagram
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form glass-card" id="contactForm">
+                    <h3>Xabar Yuborish</h3>
+                    <div class="form-group">
+                        <label for="contactName">Ismingiz</label>
+                        <input type="text" id="contactName" placeholder="Ismingizni kiriting" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactPhone">Telefon raqamingiz</label>
+                        <input type="tel" id="contactPhone" placeholder="+998 90 000 00 00" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Xabaringiz</label>
+                        <textarea id="contactMessage" rows="4" placeholder="Qaysi protsessor sizni qiziqtirmoqda?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        <span>Xabarni Yuborish</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-microchip"></i></span>
+                        <span class="logo-text">PROCESSOR <span class="neon-accent">PRO</span></span>
+                    </a>
+                    <p>
+                        Yuqori texnologiyali protsessorlar olamidagi ishonchli hamkoringiz. 
+                        Kelajak tezligini bugun his eting.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://t.me" target="_blank" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Tezkor Havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Kategoriyalar</h4>
+                    <ul>
+                        <li><a href="#products" data-footer-cat="Intel Core">Intel Core Series</a></li>
+                        <li><a href="#products" data-footer-cat="AMD Ryzen">AMD Ryzen Series</a></li>
+                        <li><a href="#products" data-footer-cat="Intel Xeon">Intel Xeon Server</a></li>
+                        <li><a href="#products" data-footer-cat="AMD Threadripper">AMD Threadripper</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Aloqa</h4>
+                    <p><i class="fa-solid fa-phone"></i> +998 (90) 123-45-67</p>
+                    <p><i class="fa-solid fa-envelope"></i> info@processorpro.uz</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Toshkent, O'zbekiston</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PROCESSOR PRO. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SHOPPING CART SIDEBAR DRAWER -->
+    <div class="overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-cart-shopping"></i> Savatcha</h3>
+            <button class="close-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItemsContainer">
+            <!-- Savatcha mahsulotlari JS orqali chiqariladi -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Jami mahsulotlar:</span>
+                    <span id="cartTotalItems">0 dona</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Umumiy summa:</span>
+                    <span id="cartTotalPrice" class="neon-accent">0 UZS</span>
+                </div>
+            </div>
+            <button class="btn btn-primary full-width" id="checkoutBtn">
+                <span>Buyurtmani Rasmiylashtirish</span>
+                <i class="fa-solid fa-check-circle"></i>
+            </button>
+            <button class="btn btn-outline full-width clear-cart-btn" id="clearCartBtn">
+                <i class="fa-solid fa-trash"></i> Savatchani tozalash
+            </button>
+        </div>
+    </aside>
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="modal-overlay" id="productModalOverlay">
+        <div class="modal-box glass-card" id="productModal">
+            <button class="modal-close" id="closeProductModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content" id="productModalContent">
+                <!-- Mahsulotning batafsil texnik xususiyatlari JS orqali yuklanadi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginModalOverlay">
+        <div class="modal-box login-modal-box glass-card">
+            <button class="modal-close" id="closeLoginModal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="login-header">
+                <i class="fa-solid fa-microchip neon-accent"></i>
+                <h3>PROCESSOR PRO Hisob</h3>
+                <p>Buyurtmalarni kuzatish uchun tizimga kiring</p>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email yoki Login</label>
+                    <input type="text" id="loginEmail" placeholder="user@processorpro.uz" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Parol</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Kirish</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
